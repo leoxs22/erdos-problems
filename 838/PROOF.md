@@ -19,9 +19,10 @@ Already $K=5$, where $\omega_5=1/(3+1/\log5)$, gives $0.49411$; $c_{10}=0.48928\
 $\omega_n(n-2+1/\kappa_n)=\omega_{n+1}(n-1+1/\kappa_n)$ for $n<K$, so $0<\omega_K<\omega_{K-1}<\dots<\omega_5<1/3$, and every summand in $c_K$ is positive.
 
 **What this does and does not settle.** Problem 838 asks to estimate $f$ and whether $\lim \log f(N)/(\log N)^2$ exists. This is a *partial*
-result: it shows that the limsup is strictly below $1/2$, the best earlier upper value we know of. It proves nothing about existence of the limit and does not determine its value.
+result: it shows that the limsup is strictly below $1/2$, the value proved by Savova. Stronger bounds were already public when this was written (see Prior work). It proves nothing about existence of the limit and does not determine its value.
 
-**Prior work.** The bound $\limsup\le 1/2$ is due to N. Savova (September 2026), who also proved that $1/2$ is optimal for mirror-decomposable sets.
+**Prior work.** *Added 27 December 2026:* two earlier results are stronger than the theorem above: limsup $<0.466$ ([C. Ibáñez Sánchez, 21 December 2026](https://zenodo.org/records/25490913)) and a limit between $3/8$ and $0.45374$ ([wispiANt, lean-proofs, 22 December 2026](https://github.com/wispiANt/lean-proofs/tree/main/erdos-hammer-838)). We found them only after publishing this text.
+The bound $\limsup\le 1/2$ is due to N. Savova (September 2026), who also proved that $1/2$ is optimal for mirror-decomposable sets.
 C. Davis proved the lower bound $\liminf\ge 1056250/4215849>0.25054$, and that $1/2$ is optimal for a wider class of cluster trees.
 W. Howe, G. Huffman, J. Kohlmeyer and L. Kruer (manuscript, December 2026) claim that the limit exists; combined with that claim, the
 theorem says that the limit is less than $0.4886$. The proof below uses none of these results. 

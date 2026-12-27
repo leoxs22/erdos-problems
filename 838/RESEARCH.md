@@ -3,8 +3,8 @@
 All logarithms are to base 2; $c$ denotes the constant in question, if the limit exists.
 
 ## Status
-- Proved here: $\limsup\log f(N)/(\log N)^2<0.4886$ ([PROOF.md](PROOF.md)).
-- Known lower bound: $\liminf>0.25054$ (Davis). The value of $c$ is open.
+- Proved here (superseded): $\limsup\log f(N)/(\log N)^2<0.4886$ ([PROOF.md](PROOF.md)).
+- Best bounds we know of, both earlier than this work and by others: $3/8\le c\le 0.45374$ (wispiANt, lean-proofs). The value of $c$ is open.
 
 ## Idea
 In iterated Erdős–Szekeres blocks every binary step costs its share of $\frac12(\log N)^2$. Replacing, in each step, the points of the left part by tiny steep cups and those of the right part by tiny steep caps
@@ -16,10 +16,11 @@ Exploratory; scripts and derivations are not included here.
 - Chains only in the upper half of the levels of a block, constant $n=6$: gives $0.49504$. Using all levels gives $0.4941$, and letting $n$ decrease inwards gives $0.4886$.
 - Templates in which each point has its own replacement direction (small cases, SAT search): no gain over the binomial Erdős–Szekeres values in the cases tried. This is numerical evidence only.
 
-## Search for earlier work (2026-12-27)
-No upper bound below $1/2$ was found on arXiv, in public GitHub repositories, on the web or on erdosproblemaday.com. This is a search without findings, not a proof of priority.
+## Earlier work missed by our first search (corrected 27 December 2026)
+Our first search found no upper bound below $1/2$. That was wrong. Two stronger results were already public: limsup $<0.466$ ([C. Ibáñez Sánchez, 21 December 2026](https://zenodo.org/records/25490913)) and a limit between $3/8$ and $0.45374$ ([wispiANt, lean-proofs, 22 December 2026](https://github.com/wispiANt/lean-proofs/tree/main/erdos-hammer-838)).
 
 ## Directions
+Written before we knew of the two results above, which already go further.
 - Paying for a small overflow of the absorbed chains: a numerical optimisation suggests about $0.4877$ (not proved; script not included).
 - Replacement sets other than single cups and caps.
 - A better lower bound for general sets.

@@ -9,19 +9,26 @@
 The example is B = {n ≥ 1 : n ≡ 1 or s (mod N)}, with explicit N and s for each residue of d
 mod 3. The proof is in [proof.md](proof.md).
 
-## What this does and does not settle
+## Prior work found after publication (27 December 2026)
 
-- **This is a variant.** The erdosproblems.com wording of #336 uses h(r), the maximum over bases of
-  order *at most* r. Our result concerns Erdős and Graham's original g(r), where the order must be
-  exactly r. Since g(r) ≤ h(r), the periodic examples already known bound h(r) from below, but they
-  do not bound g(r), because their order can be smaller than r.
-- **The limit is conditional.** Combined with the upper bound h(r) ≤ r²/3 + O(r), our bound gives
-  lim g(r)/r² = 1/3. That upper bound comes from C. Snyder's Lean 4 proof (posted as a proof claim
-  on the erdosproblems.com forum, July 2026), which has not been refereed. Only the lower bound is
-  proved here.
-- **Novelty check.** Plagne (2004) states his examples for bases of order *at most* h. We could not
-  read Grekos (1988). If Grekos already shows that the order is exactly r, this note is only a
-  short self-contained proof of it.
+**This result is not new as a value.** A preprint by the author of
+[nik190799/math-proofs](https://github.com/nik190799/math-proofs/tree/main/erdos-336)
+(Zenodo, [doi:10.5281/zenodo.25250461](https://doi.org/10.5281/zenodo.25250461), 15 December 2026)
+claims h(r) = ⌊r(r+4)/3⌋ for every r ≥ 2. Its proof is computer-assisted and has not been
+peer reviewed. Its Proposition 2.4 deduces g(r) = h(r) from the fact that h(r) is strictly
+increasing. Our bound ⌈(d+2)²/3⌉ − 2 equals ⌊d(d+4)/3⌋, so it is exactly that value.
+
+What this note adds is narrow: a short, computer-free and unconditional proof that Plagne's
+two-residue examples have order exactly d. The deduction in the preprint needs the upper bound
+for h(r−1), which is the computer-assisted part.
+
+Other notes:
+
+- The erdosproblems.com wording of #336 uses h(r) (order *at most* r). Our statement concerns
+  g(r), Erdős and Graham's original function (order *exactly* r).
+- C. Snyder's Lean proof (July 2026, not refereed) gives h(r) ≤ r²/3 + O(r). With it, our bound
+  gives lim g(r)/r² = 1/3.
+- We did not read Grekos (1988).
 
 ## Code
 
