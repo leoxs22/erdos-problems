@@ -1,0 +1,2 @@
+262144 states per phase, 6043325 edges over 13 phases
+updates 14, minimum slack 0, potential range [-17, 0]
