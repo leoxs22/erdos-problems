@@ -14,7 +14,7 @@ that question open.
 | [Refined certificate](followup/README.md) | 146 | 302 | 624 | **1285** | **2636** | **5395** |
 
 Erdős Problem a Day verified the original submission on 28 December 2026.
-The stronger bounds for 10–12 are pending separate review. They follow
+The [29 December update](https://erdosproblemaday.com/submission/j55srr) verified the stronger bounds for 10–12. They follow
 from subdividing order intervals and recalculating the multipliers.
 The original files remain available here for comparison.
 
