@@ -6,7 +6,7 @@ $m$, of rainbow copies of each of the following graphs.
 
 * A seven-cycle.
 * A triangle and a four-cycle with one shared vertex.
-* A disjoint triangle and four-cycle.
+* The disjoint union $C_3 \sqcup C_4$ of a triangle and a four-cycle.
 
 In particular all graphs whose 2-core is on this list have the rainbow
 property in [Erdős 811](https://erdosproblemaday.com/problem/811).

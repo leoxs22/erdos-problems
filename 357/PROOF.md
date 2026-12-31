@@ -5,6 +5,10 @@ all nonempty contiguous blocks have different sums. Write $f(n)$ for the
 maximum length. We obtain
 $$ f(n)\le (163/336)n+\lceil\sqrt{2n}\rceil+6. $$
 This is a partial result on [Erdős 357](https://erdosproblemaday.com/problem/357).
+[Sonny's earlier paper](https://doi.org/10.5281/zenodo.25252984)
+gives the stronger leading coefficient $16/33$ in Theorem A and
+reports $139/288$ in Theorem B. The argument below provides a separate
+estimate with an explicit remainder.
 It leaves open whether $f(n)=o(n)$.
 
 We use the holes and free slots of [grigiq's 35/72 proof](https://github.com/grigiq/erdos-357-upper-bound/blob/main/EXPLANATION.md).

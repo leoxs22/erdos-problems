@@ -9,7 +9,10 @@ large, where $c_m>0$ depends only on $m$.
 
 * $C_7$
 * A triangle and a square sharing one vertex
-* A disjoint triangle and square
+* The disjoint union $C_3 \sqcup C_4$ of a triangle and a square
+
+The phrase “their disjoint union” in the [submission summary](https://erdosproblemaday.com/submission/vxnnz3)
+refers to this last seven-edge graph. The seven-cycle is a separate case.
 
 The same positive-density conclusion holds with constants depending on
 the graph for any fixed graph with one of these 2-cores and at most $m$

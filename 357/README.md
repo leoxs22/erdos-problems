@@ -7,7 +7,16 @@ consecutive sums distinct, the maximum length satisfies
 
 $$f(n)\le \frac{163}{336}n+\lceil\sqrt{2n}\rceil+6.$$
 
-The coefficient improves [grigiq's 35/72](https://github.com/grigiq/erdos-357-upper-bound)
+**Earlier stronger bounds.** [Sonny's deposit of 15 December 2026](https://doi.org/10.5281/zenodo.25252984)
+predates this note. Its Theorem A gives $16/33$, smaller than our
+$163/336$ by $1/3696$. The [Erdős Problem a Day reviewers](https://erdosproblemaday.com/submission/guez22)
+compiled the Lean proof of Theorem A. The same deposit states $139/288$
+in Theorem B, using an integer potential and a hand proof. The reviewers
+did not check Theorem B. Both bounds have an $O(\sqrt n)$ remainder.
+We missed this reference in the original submission and make no claim
+of a new best leading coefficient.
+
+Our coefficient improves [grigiq's 35/72](https://github.com/grigiq/erdos-357-upper-bound)
 by $1/1008$. That project gives a Lean proof of its own bound.
 We use its two counting statistics with new weights and a different
 finite comparison rule. Earlier bounds include [Snively's 44273/90000](https://github.com/dreadpiratechan/erdos-357)
