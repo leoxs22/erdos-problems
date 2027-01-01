@@ -1,0 +1,17 @@
+valid states 635697
+potential sweeps 19, maximum 17
+edges 1050839511, tight 988116
+retained 12290562, central 1673268
+length 1 compatible 1673268
+length 2 compatible 5773069
+length 3 compatible 8697963
+length 4 compatible 7225060
+length 5 compatible 4609884
+length 6 compatible 2628335
+length 7 compatible 1160101
+length 8 compatible 276947
+length 9 compatible 54249
+length 10 compatible 11615
+length 11 compatible 965
+length 12 compatible 0
+PASS

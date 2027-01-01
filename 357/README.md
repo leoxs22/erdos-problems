@@ -2,6 +2,16 @@
 
 Leandro Narosky · Partial result on [Erdős problem 357](https://erdosproblemaday.com/problem/357)
 
+## New bound
+
+The [addendum](followup/README.md) gives $f(n)\le (149/312)n+\lceil\sqrt n\rceil+6$
+using comparisons across multiple windows of [Sonny's automaton](https://doi.org/10.5281/zenodo.25252984).
+The coefficient improves $139/288$ by $19/3744$. Both
+[the proof](followup/PROOF.md) and [reproduction instructions](followup/README.md#reproduction)
+are available. The site review below concerns the original submission only.
+
+## Original submission
+
 For strictly increasing integer sequences in $[1,n]$ with all nonempty
 consecutive sums distinct, the maximum length satisfies
 

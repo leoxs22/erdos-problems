@@ -1,0 +1,28 @@
+valid states 635697 maximum potential 17
+arcs 1050839511 tight 988116 slack <= 18 246403054
+states reaching zero along tight arcs 635697
+S 11 primary 1448239 central 147259
+S 12 primary 2140809 central 227006
+S 13 primary 2992532 central 319781
+S 14 primary 3971962 central 445713
+S 15 primary 5279971 central 644726
+S 16 primary 7285519 central 937137
+S 17 primary 9679924 central 1258925
+S 18 primary 12290562 central 1673268
+length 1 tested 1673268 compatible 1673268
+length 2 tested 13109994 compatible 5773069
+length 3 tested 35752148 compatible 8697963
+length 4 tested 46830927 compatible 7225060
+length 5 tested 37832399 compatible 4609884
+length 6 tested 25991440 compatible 2628335
+length 7 tested 13823937 compatible 1160101
+length 8 tested 4610461 compatible 276947
+length 9 tested 1081735 compatible 54249
+budget 11 length 9 0 length 10 0 length 11 0 length 12 0
+budget 12 length 9 4 length 10 0 length 11 0 length 12 0
+budget 13 length 9 16 length 10 0 length 11 0 length 12 0
+budget 14 length 9 126 length 10 1 length 11 0 length 12 0
+budget 15 length 9 5562 length 10 5 length 11 0 length 12 0
+budget 16 length 9 13551 length 10 22 length 11 1 length 12 0
+budget 17 length 9 21896 length 10 214 length 11 137 length 12 0
+budget 18 length 9 54249 length 10 11615 length 11 965 length 12 0
